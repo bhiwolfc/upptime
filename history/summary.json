@@ -163,16 +163,16 @@
     "url": "https://iwanson.de",
     "icon": "https://icons.duckduckgo.com/ip3/iwanson.de.ico",
     "slug": "iwanson-international-gmb-h-dom-https",
-    "status": "down",
-    "uptime": "98.90%",
-    "uptimeDay": "92.72%",
-    "uptimeWeek": "45.24%",
-    "uptimeMonth": "72.43%",
-    "uptimeYear": "96.64%",
+    "status": "up",
+    "uptime": "98.89%",
+    "uptimeDay": "64.89%",
+    "uptimeWeek": "45.25%",
+    "uptimeMonth": "71.52%",
+    "uptimeYear": "96.56%",
     "time": 763,
-    "timeDay": 0,
-    "timeWeek": 688,
-    "timeMonth": 744,
+    "timeDay": 528,
+    "timeWeek": 656,
+    "timeMonth": 736,
     "timeYear": 757,
     "dailyMinutesDown": {
       "2025-12-08": 25,
@@ -239,7 +239,7 @@
       "2026-11-21": 1440,
       "2026-11-20": 1440,
       "2026-11-19": 1197,
-      "2026-11-30": 105
+      "2026-11-30": 506
     }
   },
   {
@@ -247,16 +247,16 @@
     "url": "https://www.iwanson.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.iwanson.de.ico",
     "slug": "iwanson-international-gmb-h-www-https",
-    "status": "down",
-    "uptime": "98.89%",
-    "uptimeDay": "93.06%",
-    "uptimeWeek": "45.29%",
-    "uptimeMonth": "72.47%",
-    "uptimeYear": "96.63%",
-    "time": 984,
-    "timeDay": 0,
-    "timeWeek": 980,
-    "timeMonth": 1938,
+    "status": "up",
+    "uptime": "98.87%",
+    "uptimeDay": "65.23%",
+    "uptimeWeek": "45.30%",
+    "uptimeMonth": "71.55%",
+    "uptimeYear": "96.55%",
+    "time": 985,
+    "timeDay": 851,
+    "timeWeek": 954,
+    "timeMonth": 1894,
     "timeYear": 1017,
     "dailyMinutesDown": {
       "2025-12-08": 25,
@@ -324,7 +324,7 @@
       "2026-11-21": 1440,
       "2026-11-20": 1440,
       "2026-11-19": 1197,
-      "2026-11-30": 100
+      "2026-11-30": 501
     }
   },
   {
@@ -332,16 +332,16 @@
     "url": "http://iwanson.de",
     "icon": "https://icons.duckduckgo.com/ip3/iwanson.de.ico",
     "slug": "iwanson-international-gmb-h-dom-http",
-    "status": "down",
-    "uptime": "98.79%",
-    "uptimeDay": "93.39%",
+    "status": "up",
+    "uptime": "98.77%",
+    "uptimeDay": "65.56%",
     "uptimeWeek": "45.34%",
-    "uptimeMonth": "72.50%",
-    "uptimeYear": "96.72%",
+    "uptimeMonth": "71.58%",
+    "uptimeYear": "96.65%",
     "time": 679,
-    "timeDay": 0,
-    "timeWeek": 756,
-    "timeMonth": 852,
+    "timeDay": 645,
+    "timeWeek": 733,
+    "timeMonth": 843,
     "timeYear": 709,
     "dailyMinutesDown": {
       "2025-12-08": 24,
@@ -406,7 +406,7 @@
       "2026-11-21": 1440,
       "2026-11-20": 1440,
       "2026-11-19": 1197,
-      "2026-11-30": 95
+      "2026-11-30": 496
     }
   },
   {
@@ -414,16 +414,16 @@
     "url": "http://www.iwanson.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.iwanson.de.ico",
     "slug": "iwanson-international-gmb-h-www-http",
-    "status": "down",
-    "uptime": "98.91%",
-    "uptimeDay": "93.73%",
-    "uptimeWeek": "45.38%",
-    "uptimeMonth": "72.53%",
-    "uptimeYear": "96.71%",
-    "time": 923,
-    "timeDay": 0,
-    "timeWeek": 1086,
-    "timeMonth": 1241,
+    "status": "up",
+    "uptime": "98.89%",
+    "uptimeDay": "65.90%",
+    "uptimeWeek": "45.39%",
+    "uptimeMonth": "71.62%",
+    "uptimeYear": "96.64%",
+    "time": 924,
+    "timeDay": 960,
+    "timeWeek": 1061,
+    "timeMonth": 1230,
     "timeYear": 980,
     "dailyMinutesDown": {
       "2025-12-08": 24,
@@ -488,7 +488,7 @@
       "2026-11-21": 1440,
       "2026-11-20": 1440,
       "2026-11-19": 1196,
-      "2026-11-30": 90
+      "2026-11-30": 491
     }
   }
 ]
