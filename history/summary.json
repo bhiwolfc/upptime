@@ -164,11 +164,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/iwanson.de.ico",
     "slug": "iwanson-international-gmb-h-dom-https",
     "status": "down",
-    "uptime": "98.91%",
-    "uptimeDay": "98.95%",
+    "uptime": "98.90%",
+    "uptimeDay": "92.72%",
     "uptimeWeek": "45.24%",
-    "uptimeMonth": "72.64%",
-    "uptimeYear": "96.65%",
+    "uptimeMonth": "72.43%",
+    "uptimeYear": "96.64%",
     "time": 763,
     "timeDay": 0,
     "timeWeek": 688,
@@ -239,7 +239,7 @@
       "2026-11-21": 1440,
       "2026-11-20": 1440,
       "2026-11-19": 1197,
-      "2026-11-30": 15
+      "2026-11-30": 105
     }
   },
   {
@@ -249,10 +249,10 @@
     "slug": "iwanson-international-gmb-h-www-https",
     "status": "down",
     "uptime": "98.89%",
-    "uptimeDay": "99.29%",
+    "uptimeDay": "93.06%",
     "uptimeWeek": "45.29%",
-    "uptimeMonth": "72.67%",
-    "uptimeYear": "96.64%",
+    "uptimeMonth": "72.47%",
+    "uptimeYear": "96.63%",
     "time": 984,
     "timeDay": 0,
     "timeWeek": 980,
@@ -324,7 +324,7 @@
       "2026-11-21": 1440,
       "2026-11-20": 1440,
       "2026-11-19": 1197,
-      "2026-11-30": 10
+      "2026-11-30": 100
     }
   },
   {
@@ -333,11 +333,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/iwanson.de.ico",
     "slug": "iwanson-international-gmb-h-dom-http",
     "status": "down",
-    "uptime": "98.80%",
-    "uptimeDay": "99.63%",
+    "uptime": "98.79%",
+    "uptimeDay": "93.39%",
     "uptimeWeek": "45.34%",
-    "uptimeMonth": "72.70%",
-    "uptimeYear": "96.74%",
+    "uptimeMonth": "72.50%",
+    "uptimeYear": "96.72%",
     "time": 679,
     "timeDay": 0,
     "timeWeek": 756,
@@ -406,7 +406,7 @@
       "2026-11-21": 1440,
       "2026-11-20": 1440,
       "2026-11-19": 1197,
-      "2026-11-30": 5
+      "2026-11-30": 95
     }
   },
   {
@@ -415,11 +415,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.iwanson.de.ico",
     "slug": "iwanson-international-gmb-h-www-http",
     "status": "down",
-    "uptime": "98.92%",
-    "uptimeDay": "99.96%",
+    "uptime": "98.91%",
+    "uptimeDay": "93.73%",
     "uptimeWeek": "45.38%",
-    "uptimeMonth": "72.74%",
-    "uptimeYear": "96.73%",
+    "uptimeMonth": "72.53%",
+    "uptimeYear": "96.71%",
     "time": 923,
     "timeDay": 0,
     "timeWeek": 1086,
@@ -488,7 +488,7 @@
       "2026-11-21": 1440,
       "2026-11-20": 1440,
       "2026-11-19": 1196,
-      "2026-11-30": 1
+      "2026-11-30": 90
     }
   }
 ]
