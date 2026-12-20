@@ -12,7 +12,7 @@
     "uptimeYear": "99.64%",
     "time": 663,
     "timeDay": 721,
-    "timeWeek": 586,
+    "timeWeek": 602,
     "timeMonth": 569,
     "timeYear": 640,
     "dailyMinutesDown": {
@@ -50,7 +50,7 @@
     "uptimeYear": "99.80%",
     "time": 647,
     "timeDay": 594,
-    "timeWeek": 572,
+    "timeWeek": 584,
     "timeMonth": 562,
     "timeYear": 629,
     "dailyMinutesDown": {
@@ -84,7 +84,7 @@
     "uptimeYear": "99.86%",
     "time": 256,
     "timeDay": 314,
-    "timeWeek": 270,
+    "timeWeek": 275,
     "timeMonth": 276,
     "timeYear": 257,
     "dailyMinutesDown": {
@@ -108,7 +108,7 @@
     "uptimeYear": "99.98%",
     "time": 256,
     "timeDay": 316,
-    "timeWeek": 267,
+    "timeWeek": 271,
     "timeMonth": 288,
     "timeYear": 258,
     "dailyMinutesDown": {
@@ -130,7 +130,7 @@
     "uptimeYear": "99.98%",
     "time": 430,
     "timeDay": 487,
-    "timeWeek": 404,
+    "timeWeek": 411,
     "timeMonth": 462,
     "timeYear": 428,
     "dailyMinutesDown": {
@@ -152,7 +152,7 @@
     "uptimeYear": "99.87%",
     "time": 419,
     "timeDay": 520,
-    "timeWeek": 443,
+    "timeWeek": 451,
     "timeMonth": 422,
     "timeYear": 416,
     "dailyMinutesDown": {
@@ -167,16 +167,16 @@
     "url": "https://iwanson.de",
     "icon": "https://icons.duckduckgo.com/ip3/iwanson.de.ico",
     "slug": "iwanson-international-gmb-h-dom-https",
-    "status": "down",
-    "uptime": "98.89%",
-    "uptimeDay": "98.96%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "76.15%",
-    "uptimeYear": "96.54%",
+    "status": "up",
+    "uptime": "98.88%",
+    "uptimeDay": "77.21%",
+    "uptimeWeek": "96.74%",
+    "uptimeMonth": "76.16%",
+    "uptimeYear": "96.48%",
     "time": 755,
-    "timeDay": 782,
-    "timeWeek": 748,
-    "timeMonth": 723,
+    "timeDay": 773,
+    "timeWeek": 752,
+    "timeMonth": 725,
     "timeYear": 758,
     "dailyMinutesDown": {
       "2026-01-08": 25,
@@ -243,7 +243,7 @@
       "2026-11-19": 1197,
       "2026-11-30": 506,
       "2026-12-03": 181,
-      "2026-12-20": 15
+      "2026-12-20": 328
     }
   },
   {
@@ -251,17 +251,17 @@
     "url": "https://www.iwanson.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.iwanson.de.ico",
     "slug": "iwanson-international-gmb-h-www-https",
-    "status": "down",
-    "uptime": "98.88%",
-    "uptimeDay": "99.30%",
-    "uptimeWeek": "99.90%",
+    "status": "up",
+    "uptime": "98.87%",
+    "uptimeDay": "77.55%",
+    "uptimeWeek": "96.79%",
     "uptimeMonth": "76.19%",
-    "uptimeYear": "96.53%",
-    "time": 993,
-    "timeDay": 1203,
-    "timeWeek": 1097,
-    "timeMonth": 1070,
-    "timeYear": 1031,
+    "uptimeYear": "96.47%",
+    "time": 994,
+    "timeDay": 1266,
+    "timeWeek": 1132,
+    "timeMonth": 1080,
+    "timeYear": 1032,
     "dailyMinutesDown": {
       "2026-01-08": 25,
       "2026-01-13": 50,
@@ -328,7 +328,7 @@
       "2026-11-19": 1197,
       "2026-11-30": 501,
       "2026-12-03": 177,
-      "2026-12-20": 10
+      "2026-12-20": 323
     }
   },
   {
@@ -336,17 +336,17 @@
     "url": "http://iwanson.de",
     "icon": "https://icons.duckduckgo.com/ip3/iwanson.de.ico",
     "slug": "iwanson-international-gmb-h-dom-http",
-    "status": "down",
-    "uptime": "98.78%",
-    "uptimeDay": "99.63%",
-    "uptimeWeek": "99.95%",
+    "status": "up",
+    "uptime": "98.77%",
+    "uptimeDay": "77.88%",
+    "uptimeWeek": "96.84%",
     "uptimeMonth": "76.22%",
-    "uptimeYear": "96.63%",
+    "uptimeYear": "96.57%",
     "time": 690,
-    "timeDay": 989,
-    "timeWeek": 847,
-    "timeMonth": 825,
-    "timeYear": 725,
+    "timeDay": 1007,
+    "timeWeek": 881,
+    "timeMonth": 833,
+    "timeYear": 726,
     "dailyMinutesDown": {
       "2026-01-08": 25,
       "2026-01-13": 49,
@@ -410,7 +410,7 @@
       "2026-11-19": 1197,
       "2026-11-30": 496,
       "2026-12-03": 172,
-      "2026-12-20": 5
+      "2026-12-20": 318
     }
   },
   {
@@ -418,17 +418,17 @@
     "url": "http://www.iwanson.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.iwanson.de.ico",
     "slug": "iwanson-international-gmb-h-www-http",
-    "status": "down",
-    "uptime": "98.90%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
+    "status": "up",
+    "uptime": "98.89%",
+    "uptimeDay": "78.22%",
+    "uptimeWeek": "96.89%",
     "uptimeMonth": "76.25%",
-    "uptimeYear": "96.62%",
-    "time": 944,
-    "timeDay": 1444,
-    "timeWeek": 1231,
-    "timeMonth": 1197,
-    "timeYear": 1010,
+    "uptimeYear": "96.56%",
+    "time": 945,
+    "timeDay": 1442,
+    "timeWeek": 1273,
+    "timeMonth": 1206,
+    "timeYear": 1011,
     "dailyMinutesDown": {
       "2026-01-08": 25,
       "2026-01-13": 49,
@@ -492,7 +492,7 @@
       "2026-11-19": 1196,
       "2026-11-30": 491,
       "2026-12-03": 167,
-      "2026-12-20": 0
+      "2026-12-20": 314
     }
   }
 ]
